@@ -1,0 +1,7 @@
+target/
+.idea/
+.vscode/
+*.iml
+
+src/main/resources/static/uploads/*
+!src/main/resources/static/uploads/.gitkeep
